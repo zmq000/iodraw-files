@@ -10,7 +10,7 @@
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-1" value="启动按钮" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="60" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="MTfAcd7mZIWEw6Pf7ax_-2" value="设备初始化完成" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+        <mxCell id="MTfAcd7mZIWEw6Pf7ax_-2" value="1、设备初始化完成&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;2&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="200" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
