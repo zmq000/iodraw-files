@@ -1,22 +1,22 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="O9POs_tMpas51gyB8dTL">
-    <mxGraphModel dx="954" dy="717" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1781" dy="717" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="MTfAcd7mZIWEw6Pf7ax_-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="340" y="200" as="targetPoint" />
+            <mxPoint x="40" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-1" value="启动按钮" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="60" width="120" height="60" as="geometry" />
+          <mxGeometry x="-20" y="80" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="MTfAcd7mZIWEw6Pf7ax_-47" target="MTfAcd7mZIWEw6Pf7ax_-49">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-47" value="启动条件" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="200" width="160" height="120" as="geometry">
+          <mxGeometry x="-20" y="220" width="160" height="120" as="geometry">
             <mxRectangle x="280" y="200" width="80" height="50" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -27,15 +27,15 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-49" value="启动自检" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="400" width="160" height="120" as="geometry">
+          <mxGeometry x="-20" y="420" width="160" height="120" as="geometry">
             <mxRectangle x="280" y="200" width="80" height="50" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-50" value="气缸和轴的位置检测" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;" vertex="1" parent="MTfAcd7mZIWEw6Pf7ax_-49">
           <mxGeometry y="50" width="160" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="MTfAcd7mZIWEw6Pf7ax_-52" value="" style="whiteSpace=wrap;html=1;fontSize=14;fontStyle=0;startSize=50;rounded=1;strokeWidth=2;shadow=0;dashed=0;arcSize=4;" vertex="1" parent="1">
-          <mxGeometry x="300" y="630" width="120" height="60" as="geometry" />
+        <mxCell id="MTfAcd7mZIWEw6Pf7ax_-52" value="都满足延时启动" style="whiteSpace=wrap;html=1;fontSize=14;fontStyle=0;startSize=50;rounded=1;strokeWidth=2;shadow=0;dashed=0;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry y="650" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
