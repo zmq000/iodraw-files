@@ -37,6 +37,9 @@
         <mxCell id="MTfAcd7mZIWEw6Pf7ax_-52" value="都满足延时启动" style="whiteSpace=wrap;html=1;fontSize=14;fontStyle=0;startSize=50;rounded=1;strokeWidth=2;shadow=0;dashed=0;arcSize=4;" vertex="1" parent="1">
           <mxGeometry y="650" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="MTfAcd7mZIWEw6Pf7ax_-54" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
